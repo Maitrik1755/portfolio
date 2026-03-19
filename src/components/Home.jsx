@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import pdf from "../pdf/resume.pdf";
+
 import hero from "./data/hero.json";
 import Typed from "typed.js";
 
@@ -9,9 +10,9 @@ const Home = () => {
     const options = {
       strings: [
         "Welcome to my profile",
-        "My Name is John Doe",
+        "My Name is Maitrik patel",
         "I'm full stack developer",
-        "Androide Developer (React Native)",
+        
       ],
       typeSpeed: 50,
       backSpeed: 50,
