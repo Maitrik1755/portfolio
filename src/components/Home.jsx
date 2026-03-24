@@ -1,6 +1,7 @@
 import React, { useEffect, useRef } from "react";
 import pdf from "../pdf/resume.pdf";
 
+
 import hero from "./data/hero.json";
 import Typed from "typed.js";
 
